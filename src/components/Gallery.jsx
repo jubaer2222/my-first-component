@@ -8,6 +8,7 @@ const Gallery = () => {
       <Profile />
       <Profile />
       <Profile />
+      <Profile />
     </section>
   );
 };
